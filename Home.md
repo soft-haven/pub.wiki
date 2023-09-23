@@ -1,5 +1,6 @@
-Welcome to the pub wiki!
-![txt](img.lala)
+# Welcome to the pub wiki!
+[gohere](www)
+![the pic](jpg)
 
 * 1
 * 1
